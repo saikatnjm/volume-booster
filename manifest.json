@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Simple Volume Booster",
+  "version": "1.0",
+  "description": "Boost any tab's volume up to 600%.",
+  "permissions": ["tabCapture", "offscreen", "activeTab"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Volume Booster"
+  }
+}

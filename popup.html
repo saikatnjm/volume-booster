@@ -1,0 +1,27 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { width: 220px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif;
+           background: #1e1e1e; color: #eee; }
+    .row { display: flex; justify-content: space-between; align-items: baseline; }
+    #value { font-size: 22px; font-weight: 600; }
+    input[type=range] { width: 100%; margin: 12px 0; accent-color: #4caf50; }
+    button { width: 100%; padding: 6px; border: 0; border-radius: 6px;
+             background: #333; color: #eee; cursor: pointer; }
+    button:hover { background: #444; }
+    .coffee { display: block; margin-top: 10px; text-align: center; font-size: 12px;
+              color: #aaa; text-decoration: none; }
+    .coffee:hover { color: #eee; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="row"><span>Volume</span><span id="value">100%</span></div>
+  <input id="slider" type="range" min="0" max="600" step="10" value="100">
+  <button id="reset">Turn off (back to 100%)</button>
+  <a class="coffee" href="https://buymeacoffee.com/njmsaikat" target="_blank" rel="noopener">☕ Buy me a coffee</a>
+  <script src="popup.js"></script>
+  <script src="signature.js"></script>
+</body>
+</html>
