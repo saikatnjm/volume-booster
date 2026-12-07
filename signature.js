@@ -1,10 +1,10 @@
 // The maker's signature in this page's DevTools console. A separate file because the MV3 extension
 // CSP forbids inline scripts. Console only: nothing on the page, nothing stored, nothing sent.
 (() => {
-  // `portfolio` is empty until there is one; the GitHub page stands in for it.
+  // `portfolio` is shown when set; the GitHub page stands in if it is ever emptied.
   const AUTHOR = {
     name: 'Saikat',
-    portfolio: '',
+    portfolio: 'https://saikatroy.netlify.app/',
     github: 'https://github.com/saikatnjm',
     coffee: 'https://buymeacoffee.com/njmsaikat',
   };
